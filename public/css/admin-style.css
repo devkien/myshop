@@ -1,0 +1,242 @@
+body {
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.admin-sidebar {
+  height: 100vh;
+  width: 20%;
+}
+
+.admin-content {
+  height: 100vh;
+  width: 100%;
+  overflow-y: scroll;
+}
+
+.admin-sidebar-navigations {
+  width: 100%;
+  height: 100%;
+}
+
+.admin-sidebar-navigations a {
+  text-decoration: none;
+  color: rgb(230, 230, 230);
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  padding-left: 1rem;
+}
+
+.admin-sidebar-navigations svg {
+  color: rgb(230, 230, 230);
+}
+
+.admin-sidebar-navigations ul {
+  list-style: none;
+
+}
+
+.admin-sidebar-navigations ul li:hover {
+  background-color: rgb(250, 61, 61);
+}
+
+
+
+
+
+/* The sidebar menu  MOBILE*/
+.mobile-sidebar {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  overflow-x: hidden;
+  transition: 0.5s;
+}
+
+
+/* Button for openning sidebar */
+.openbtn {
+  cursor: pointer;
+  background-color: #111;
+  color: white;
+  border: none;
+}
+
+.openbtn:hover {
+  background-color: #444;
+}
+
+/*button for closing sidebar*/
+.closebtn {
+  cursor: pointer;
+  background-color: #111;
+  color: white;
+  border: none;
+  display: none;
+}
+
+.closebtn:hover {
+  background-color: #444;
+
+}
+
+
+
+
+
+@media screen and (max-height: 450px) {
+  .mobile-sidebar {
+    padding-top: 15px;
+  }
+
+  .mobile-sidebar a {
+    font-size: 18px;
+  }
+}
+
+@media screen and (max-width: 300px) {
+  .mobile-sidebar {
+    padding-top: 12px;
+  }
+
+  .mobile-sidebar a {
+    font-size: 12px;
+  }
+}
+
+
+/*admin image thumbnail*/
+
+.admin-product-image {
+  max-width: 120px;
+  max-height: 120px;
+}
+
+.admin-product-add-import-export {
+  display: flex;
+  column-gap: 5px;
+  justify-content: end;
+}
+
+
+/* scrollbar height and width */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: rgb(226, 83, 83);
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: rgb(226, 83, 83);
+  ;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+
+
+
+/*admin product content editor*/
+
+.product-content-editor {
+  height: 1000px;
+  border: 1px solid black;
+}
+
+.product-specs-editor {
+  height: 700px;
+}
+
+
+
+#changeImage:hover {
+  cursor: pointer;
+}
+
+#changeImages:hover {
+  cursor: pointer;
+}
+
+
+/*Class cho ảnh trong mục admim/images */
+.admin-home-images a {
+  text-decoration: none;
+  color: black;
+}
+
+.admin-home-images a:hover {
+  cursor: pointer;
+  color: red;
+}
+
+.admin-sidebar-navigations {
+  width: 250px;
+  background-color: #dc3545;
+  /* Màu nền đỏ */
+  color: white;
+  padding: 20px;
+  position: fixed;
+  height: 100%;
+  top: 0;
+  left: 0;
+}
+
+.admin-sidebar-navigations img {
+  max-width: 100%;
+  height: auto;
+}
+
+.admin-sidebar-navigations ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.admin-sidebar-navigations li {
+  margin-bottom: 5px;
+}
+
+.admin-sidebar-navigations h5 {
+  display: flex;
+  align-items: center;
+  font-size: 18px;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.admin-sidebar-navigations h5:hover {
+  color: #ffc107;
+  /* Màu vàng khi hover */
+}
+
+.admin-sidebar-navigations h5 svg {
+  margin-right: 10px;
+}
+
+.admin-sidebar-navigations .menu-item {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.admin-sidebar-navigations .menu-item:hover {
+  color: #ffc107;
+  /* Màu vàng khi hover */
+  text-decoration: underline;
+}
+
+/* Đảm bảo rằng sidebar sẽ luôn dính phía bên trái */
+.admin-sidebar-navigations.fixed {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 999;
+}
